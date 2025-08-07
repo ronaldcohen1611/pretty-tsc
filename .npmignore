@@ -1,0 +1,9 @@
+test/
+*.test.js
+*.test.ts
+.github/
+.gitignore
+node_modules/
+*.log
+.DS_Store
+pretty-tsc-*.tgz
