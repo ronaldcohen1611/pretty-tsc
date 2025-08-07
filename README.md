@@ -7,11 +7,13 @@
 ## Why Another TypeScript Validation Tool?
 
 Standard `tsc` output can be:
+
 - Bland
 - Hard to read
 - Lacking visual feedback
 
 `pretty-tsc` adds:
+
 - 🌈 Colorful output
 - ✨ Animated spinner
 - 📍 Precise error location highlighting
@@ -58,4 +60,4 @@ Contributions welcome! Feel free to open issues or submit PRs.
 
 ## License
 
-MIT License
+ISC License
